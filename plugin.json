@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "companyregistryapi",
+  "version": "1.0.0",
+  "description": "Look up companies in official registers, check a counterparty's registration and match company lists to permanent IDs, free and without a key.",
+  "author": {
+    "name": "Coragrid",
+    "email": "contact@companyregistryapi.com",
+    "url": "https://companyregistryapi.com"
+  },
+  "homepage": "https://companyregistryapi.com",
+  "repository": "https://github.com/coragrid/companyregistryapi",
+  "license": "MIT OR Apache-2.0",
+  "keywords": [
+    "company",
+    "company registry",
+    "business id",
+    "kyb",
+    "mcp",
+    "agent skills"
+  ]
+}

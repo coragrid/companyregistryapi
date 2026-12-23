@@ -1,0 +1,43 @@
+{
+  "name": "companyregistryapi",
+  "version": "1.0.0",
+  "description": "JavaScript SDK and command line for the free CompanyRegistryAPI.com API: search companies in official registers and read profiles and officers, without a key.",
+  "keywords": [
+    "companyregistryapi",
+    "company-registry",
+    "company-data",
+    "business-register",
+    "company-search",
+    "kyb",
+    "sdk",
+    "cli"
+  ],
+  "homepage": "https://companyregistryapi.com",
+  "bugs": {
+    "url": "https://github.com/coragrid/companyregistryapi/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/coragrid/companyregistryapi.git"
+  },
+  "license": "MIT OR Apache-2.0",
+  "type": "module",
+  "exports": "./index.js",
+  "types": "index.d.ts",
+  "bin": {
+    "companyregistryapi": "cli.js"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "cli.js",
+    "LICENSE-MIT",
+    "LICENSE-APACHE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  }
+}
