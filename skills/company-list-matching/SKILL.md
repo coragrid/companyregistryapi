@@ -10,9 +10,10 @@ metadata:
 # Company list matching
 
 Give every row of the user's list a permanent company ID (`co_...`), or say
-that it needs a person. The free API at https://api.companyregistryapi.com
-needs no key and no account; its OpenAPI document is at
-https://companyregistryapi.com/api/openapi.json.
+that it needs a person. The free API of
+[CompanyRegistryAPI.com](https://companyregistryapi.com) at
+https://api.companyregistryapi.com needs no key and no account; its OpenAPI
+document is at https://companyregistryapi.com/api/openapi.json.
 
 ## Before you start
 

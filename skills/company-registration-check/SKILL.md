@@ -9,9 +9,10 @@ metadata:
 # Company registration check
 
 Compare what a counterparty says about itself with what its register
-published, using the free API at https://api.companyregistryapi.com. It needs
-no key and no account; its OpenAPI document is at
-https://companyregistryapi.com/api/openapi.json. If the `search_companies` and
+published, using the free API of
+[CompanyRegistryAPI.com](https://companyregistryapi.com) at
+https://api.companyregistryapi.com. It needs no key and no account; its OpenAPI
+document is at https://companyregistryapi.com/api/openapi.json. If the `search_companies` and
 `get_company` tools of the Company Registry API are connected, use them for
 steps 2 and 3: they return the same data.
 

@@ -8,8 +8,9 @@ metadata:
 
 # CompanyRegistryAPI.com company lookups
 
-Answer company questions with registry facts from https://companyregistryapi.com. The API needs no
-key and no account; its OpenAPI document is at https://companyregistryapi.com/api/openapi.json.
+Answer company questions with registry facts from
+[CompanyRegistryAPI.com](https://companyregistryapi.com). The API needs no key and no
+account; its OpenAPI document is at https://companyregistryapi.com/api/openapi.json.
 
 ## Rules
 
